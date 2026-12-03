@@ -1,0 +1,81 @@
+Id,Mufaj,Kiado,Szerzo,Cim,Kiadas_Eve,Ar_HUF,Keszlet_Db,Ertekeles
+1,Regény,Szélrózsa Kiadó,Fodor Krisztina,Ködös hajnal a Tiszán,2008,5190,140,3.9
+2,Krimi,Szélrózsa Kiadó,Rácz Olivér,Utolsó hívás,2007,3490,37,4.1
+3,Gyerekkönyv,Napfolt Kiadó,Tóth Emese,A dínók nyomában,2009,3090,25,4.4
+4,Krimi,Szélrózsa Kiadó,Rácz Olivér,Az ügyész titka,2012,3890,55,4.4
+5,Ifjúsági,Tölgyfa Kiadó,Tóth Emese,Pixelszív,2016,4090,105,3.7
+6,Sci-fi,Mérföldkő Kiadó,Erdős Patrik,Az utolsó kolónia,2013,4490,45,3.9
+7,Fantasy,Kék Bagoly Kiadó,Erdős Patrik,Árnyak tornya,2015,4890,144,3.5
+8,Ifjúsági,Lámpás Kiadó,Tóth Emese,Lány a lépcsőházban,2024,3990,37,3.5
+9,Gyerekkönyv,Napfolt Kiadó,Pásztor Mira,Színes ABC,2008,2590,155,3.5
+10,Fantasy,Mérföldkő Kiadó,Mohácsi Kinga,Az elveszett korona,2008,4990,84,4.2
+11,Regény,Tölgyfa Kiadó,Fodor Krisztina,A harmadik nyár,2015,3890,72,3.7
+12,Szakkönyv,Mérföldkő Kiadó,Gál Norbert,SQL lépésről lépésre,2024,13690,137,3.5
+13,Regény,Tölgyfa Kiadó,Pálfi Noémi,Az utolsó villamos,2020,4890,0,3.7
+14,Szakácskönyv,Szélrózsa Kiadó,Mészáros Gergely,Vegán ünnepek,2009,5290,0,3.3
+15,Regény,Szélrózsa Kiadó,Fodor Krisztina,A kertész fiai,2015,5390,75,4.4
+16,Krimi,Szélrózsa Kiadó,Vida Henrietta,A kilencedik kulcs,2010,3990,60,3.9
+17,Krimi,Szélrózsa Kiadó,Bognár Ádám,A pincér hazudik,2010,5190,27,3.8
+18,Sci-fi,Mérföldkő Kiadó,Erdős Patrik,A gépek álma,2008,5990,148,4.3
+19,Sci-fi,Kék Bagoly Kiadó,Erdős Patrik,Utazás a Kepler-22b-re,2008,6090,54,3.8
+20,Szakácskönyv,Napfolt Kiadó,Mészáros Gergely,Sütemények karácsonyra,2023,3290,110,3.4
+21,Szakkönyv,Mérföldkő Kiadó,Gál Norbert,Algoritmusok és adatszerkezetek,2016,8990,58,3.5
+22,Gyerekkönyv,Napfolt Kiadó,Csányi Panna,Sün Samu télen,2024,3390,127,4.4
+23,Sci-fi,Mérföldkő Kiadó,Kardos Vivien,Kódnév: Orion,2019,5590,96,4.3
+24,Gyerekkönyv,Napfolt Kiadó,Pásztor Mira,A kíváncsi zsiráf,2021,3090,111,3.5
+25,Sci-fi,Kék Bagoly Kiadó,Erdős Patrik,Csillagkikötő,2022,5590,83,4.2
+26,Gyerekkönyv,Lámpás Kiadó,Csányi Panna,Hol alszik a szél?,2007,2890,0,3.3
+27,Ifjúsági,Tölgyfa Kiadó,Somogyi Dániel,Hazafelé,2015,3290,0,5.0
+28,Szakácskönyv,Szélrózsa Kiadó,Mészáros Gergely,Kenyér otthon,2011,4590,157,3.5
+29,Fantasy,Kék Bagoly Kiadó,Erdős Patrik,Holdkő-krónikák III.,2015,5890,157,4.0
+30,Szakkönyv,Mérföldkő Kiadó,Huszár Eszter,Git és GitHub zsebkönyv,2025,8090,57,4.8
+31,Szakácskönyv,Napfolt Kiadó,Mészáros Gergely,Egészséges uzsonnák,2014,3090,155,4.3
+32,Szakácskönyv,Napfolt Kiadó,Fenyő Ilona,Halételek a Balatonról,2008,3490,115,3.7
+33,Ifjúsági,Lámpás Kiadó,Somogyi Dániel,Kettős játszma,2015,4290,129,3.7
+34,Szakácskönyv,Szélrózsa Kiadó,Fenyő Ilona,Bográcsban főzni jó,2013,2790,42,3.3
+35,Ifjúsági,Tölgyfa Kiadó,Somogyi Dániel,Titkos napló,2017,3590,158,4.2
+36,Szakácskönyv,Szélrózsa Kiadó,Fenyő Ilona,Magyar konyha ma,2024,8090,153,4.9
+37,Sci-fi,Kék Bagoly Kiadó,Erdős Patrik,Az Androméda-protokoll,2021,4990,16,3.2
+38,Gyerekkönyv,Napfolt Kiadó,Tóth Emese,Pöttyös Pocok kalandjai,2017,3890,76,4.6
+39,Krimi,Kék Bagoly Kiadó,Rácz Olivér,Gyilkosság a 4-es metrón,2025,4390,158,3.3
+40,Krimi,Szélrózsa Kiadó,Vida Henrietta,Halál a Balaton-felvidéken,2009,3290,24,4.2
+41,Szakkönyv,Tölgyfa Kiadó,Gál Norbert,Excel profiknak,2011,7890,118,3.3
+42,Szakkönyv,Mérföldkő Kiadó,Gál Norbert,C# a gyakorlatban,2006,9190,151,4.7
+43,Szakkönyv,Tölgyfa Kiadó,Gál Norbert,Olvasható kód,2010,7190,67,4.0
+44,Sci-fi,Mérföldkő Kiadó,Erdős Patrik,Fagyott bolygó,2017,6290,0,3.9
+45,Gyerekkönyv,Lámpás Kiadó,Tóth Emese,Cicák a padláson,2018,3090,136,3.3
+46,Krimi,Kék Bagoly Kiadó,Vida Henrietta,Néma tanú,2015,5190,137,3.5
+47,Fantasy,Mérföldkő Kiadó,Lengyel Bálint,Holdkő-krónikák II.,2021,4490,153,4.1
+48,Krimi,Kék Bagoly Kiadó,Vida Henrietta,A hamis végrendelet,2014,4290,158,4.1
+49,Krimi,Kék Bagoly Kiadó,Rácz Olivér,Vér a Dunán,2010,3790,45,4.3
+50,Ifjúsági,Tölgyfa Kiadó,Tóth Emese,Nyári tábor a Bakonyban,2013,3690,97,3.5
+51,Fantasy,Kék Bagoly Kiadó,Lengyel Bálint,Holdkő-krónikák I.,2022,5690,0,4.5
+52,Gyerekkönyv,Napfolt Kiadó,Tóth Emese,Mesék a Holdról,2024,2390,6,3.7
+53,Fantasy,Mérföldkő Kiadó,Mohácsi Kinga,Tűzből született,2025,3990,33,4.0
+54,Sci-fi,Mérföldkő Kiadó,Kardos Vivien,Időhurok,2010,4690,116,4.3
+55,Ifjúsági,Lámpás Kiadó,Somogyi Dániel,A suli legmenőbb bandája,2023,3890,117,3.3
+56,Fantasy,Kék Bagoly Kiadó,Erdős Patrik,Szélvarázs,2014,5590,120,4.0
+57,Ifjúsági,Lámpás Kiadó,Pálfi Noémi,Szökés a kollégiumból,2024,4190,92,3.8
+58,Gyerekkönyv,Napfolt Kiadó,Csányi Panna,A bátor kis teknős,2013,2790,128,3.5
+59,Szakácskönyv,Napfolt Kiadó,Fenyő Ilona,Gyors vacsorák 30 perc alatt,2023,3190,144,4.1
+60,Fantasy,Kék Bagoly Kiadó,Lengyel Bálint,A ködmágus,2009,4190,128,3.8
+61,Krimi,Kék Bagoly Kiadó,Bognár Ádám,Éjszakai műszak,2006,5090,0,4.7
+62,Regény,Lámpás Kiadó,Fodor Krisztina,Üvegház,2008,4890,147,4.5
+63,Regény,Szélrózsa Kiadó,Halmi Gábor,Mire a hó elolvad,2016,5290,70,3.9
+64,Szakácskönyv,Napfolt Kiadó,Fenyő Ilona,Nagymama konyhája,2014,4990,135,3.6
+65,Regény,Tölgyfa Kiadó,Halmi Gábor,Csendes udvar,2022,4690,121,3.3
+66,Fantasy,Mérföldkő Kiadó,Mohácsi Kinga,A sárkányok völgye,2019,5590,97,4.7
+67,Szakácskönyv,Szélrózsa Kiadó,Fenyő Ilona,Levesek könyve,2013,2690,76,4.2
+68,Gyerekkönyv,Lámpás Kiadó,Pásztor Mira,Esti mese 365 napra,2016,2490,61,4.7
+69,Szakkönyv,Mérföldkő Kiadó,Gál Norbert,Hálózatok alapjai,2010,16490,132,4.7
+70,Ifjúsági,Lámpás Kiadó,Tóth Emese,Csapatkapitány,2022,4190,84,4.4
+71,Regény,Lámpás Kiadó,Pálfi Noémi,Levelek Szegedről,2010,4890,111,3.7
+72,Regény,Szélrózsa Kiadó,Pálfi Noémi,A pék lánya,2020,5190,137,3.4
+73,Szakkönyv,Mérföldkő Kiadó,Huszár Eszter,Webfejlesztés kezdőknek,2020,8990,112,3.5
+74,Szakkönyv,Tölgyfa Kiadó,Huszár Eszter,Projektmenedzsment a gyakorlatban,2019,10190,86,4.3
+75,Regény,Szélrózsa Kiadó,Fodor Krisztina,Két part között,2009,3790,79,4.4
+76,Krimi,Szélrózsa Kiadó,Vida Henrietta,Hideg nyomok,2016,4490,49,4.4
+77,Sci-fi,Mérföldkő Kiadó,Antal Benedek,Vörös horizont,2012,4190,69,4.7
+78,Ifjúsági,Lámpás Kiadó,Tóth Emese,Az influenszer,2024,2690,48,3.3
+79,Fantasy,Mérföldkő Kiadó,Mohácsi Kinga,A hetedik rúna,2026,6790,53,4.0
+80,Szakkönyv,Mérföldkő Kiadó,Huszár Eszter,Digitális fotózás,2014,6090,68,3.2
